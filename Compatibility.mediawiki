@@ -13,5 +13,5 @@ This page contains a list of games which have been tested and the known compatib
 |-
 | Wii Sports || RSPP || PAL || v1 || No || - || - || Missing symbol 'WPAD_Read' error.
 |-
-| Wii Sports || RSPP || PAL || v2 || Yes || Somewhat || Minor || Bowling seems to work. Everything else seems sketchy.
+| Wii Sports || RSPP || PAL || v2 || Yes || Somewhat || Minor || Bowling seems to work. Everything else seems sketchy. Best to use Guest Miis.
 |}
