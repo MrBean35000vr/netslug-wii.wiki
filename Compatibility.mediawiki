@@ -9,9 +9,11 @@ This page contains a list of games which have been tested and the known compatib
 | * RNG not synced.
 * GCN controllers not synced.
 |-
-| Mario Strikers Charged Football || R4QP || PAL || ? || No || - || - || Crashes before Health & Safety screen.
+| Mario Strikers Charged Football || R4QP || PAL || ? || No || - || - || Missing symbol 'WPADControlDpd' error.
 |-
-| Wii Sports || RSPP || PAL || v1 || No || - || - || Missing symbol 'WPAD_Read' error.
+| Wii Play || RHAP || PAL || v1 || No || - || - || Missing symbol 'WPADRead' error.
+|-
+| Wii Sports || RSPP || PAL || v1 || No || - || - || Missing symbol 'WPADRead' error.
 |-
 | Wii Sports || RSPP || PAL || v2 || Yes || Somewhat || Minor || Bowling seems to work. Everything else seems sketchy. Best to use Guest Miis.
 |}
