@@ -3,7 +3,7 @@ This page contains a list of games which have been tested and the known compatib
 {| class="wikitable sortable"
 ! Name !! Title ID & Version !! Boots !! Controller Sync !! Gameplay Sync !! Comments 
 |-
-| New Super Mario Bros. Wii || SMNP v2 SMNP v3 || Yes || Yes || Most || Spinning in front of background flowers causes desync.
+| New Super Mario Bros. Wii || SMNP v2 SMNP v3 || Yes || Yes || Most || Spinning in front of background flowers causes desync. Some levels have sync difficulties (5-4, for instance).
 |-
 | Mario Kart Wii || RMCP v1 || Yes || Most || Most
 | * RNG not synced.
